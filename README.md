@@ -1,25 +1,54 @@
-# Hi, I'm Aayush Bhadbhade 👋
+# Aayush Bhadbhade
 
-**Applied AI & Software Engineering** · B.Tech Information Technology, VIT Pune · Class of 2027
+**Applied AI & Software Engineering** · B.Tech Information Technology · VIT Pune · Class of 2027
 
 I build evidence-grounded AI applications, retrieval systems, multi-agent workflows and full-stack software. I'm interested in understanding how models work from first principles and turning that understanding into reliable, useful products.
 
-[Portfolio](https://aayush-bhadbhade.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aayush-bhadbhade/) · Pune, India
+[Portfolio](https://aayush-portfolio-one-delta.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aayush-bhadbhade/) · Pune, India
+
+Open to internships and early-career opportunities in **applied AI, ML, backend and software engineering**.
 
 ## Featured projects
 
-| Project | What I built |
+### [UK Higher Education Intelligence Platform](https://github.com/AayushJB03/UK-Higher-Education-Intelligence-Platform) — In progress
+Evidence-grounded postgraduate research platform covering the universities of Leeds, Birmingham and York.
+
+- Registered 25 official sources with change detection, version fingerprints and provenance-aware fact storage.
+- Benchmarked PostgreSQL full-text search against BGE Small dense retrieval with exact cosine similarity on a frozen 17-passage corpus.
+- Improved **Hit@1 from 84.6% to 92.3%** on 26 answerable or partially answerable development questions; dense Recall@5 reached 100%. Held-out evaluation and hybrid RAG are planned.
+- Established database migrations, API readiness checks and CI workflows for linting, type checks, tests and frontend builds.
+
+**Stack:** Python, FastAPI, PostgreSQL, pgvector, ONNX Runtime, React, Docker, GitHub Actions.
+
+### [GPT from Scratch](https://github.com/AayushJB03/GPT-from-scratch)
+A small language model built to understand Transformer internals through implementation.
+
+- Implemented a decoder-only Transformer with causal multi-head self-attention, character and BPE tokenizers, next-token training, checkpointing and top-k sampling.
+- Trained a 106K-parameter model on CPU; demo validation loss fell from 3.3182 to 0.1453 on the bundled corpus.
+- Compared tokenizers using bits per byte on held-out text.
+
+**Stack:** Python, PyTorch, Transformers, BPE tokenization.
+
+### [ResearchMind — Multi-Agent Research Pipeline](https://github.com/AayushJB03/Multi-agent-research)
+A four-stage agent workflow for web research, source extraction, report synthesis and evaluation.
+
+- Built ReAct search and reader agents with Tavily web search and BeautifulSoup extraction.
+- Added LLM-based critic scoring, a Streamlit interface with live progress and a CLI for sequential research execution.
+
+**Stack:** Python, LangGraph, LangChain, Gemini 2.5 Flash, Tavily, BeautifulSoup, Streamlit.
+
+### [StorageIQ — AI-Powered Linux Storage Optimisation](https://github.com/suraj472226/siq)
+Final-year team project. Collaborated on an offline tool to identify duplicate and cold files, forecast storage growth, and recommend cleanup or archiving using filesystem metadata.
+
+**Stack:** Python, FastAPI, scikit-learn, Ollama, SQLite.
+
+## Additional projects
+
+| Project | Focus |
 |---|---|
-| **[UK Higher Education Intelligence Platform](https://github.com/AayushJB03/UK-Higher-Education-Intelligence-Platform)** · In progress | Evidence-grounded postgraduate research platform for Leeds, Birmingham and York. Registered 25 official sources with change detection and provenance-aware storage; benchmarked PostgreSQL lexical search against BGE Small dense retrieval. **Hit@1: 84.6% → 92.3%** on 26 answerable or partially answerable development questions, with 100% dense Recall@5. Held-out evaluation and hybrid retrieval are planned. **Stack:** Python, FastAPI, PostgreSQL, pgvector, ONNX Runtime, React, Docker, GitHub Actions. |
-| **[GPT from Scratch](https://github.com/AayushJB03/GPT-from-scratch)** | Implemented a decoder-only Transformer with causal multi-head attention, character and BPE tokenization, next-token training, checkpointing and top-k sampling. Trained a 106K-parameter model on CPU; demo validation loss fell from 3.3182 to 0.1453 on the bundled corpus. **Stack:** Python, PyTorch. |
-| **[ResearchMind — Multi-Agent Research Pipeline](https://github.com/AayushJB03/Multi-agent-research)** | Four-stage workflow for web search, source extraction, report synthesis and critic scoring, with a Streamlit interface and CLI. **Stack:** Python, LangGraph, LangChain, Gemini 2.5 Flash, Tavily, BeautifulSoup, Streamlit. |
-| **[StorageIQ — AI-Powered Linux Storage Optimisation](https://github.com/suraj472226/siq)** · Final-year team project | Collaborated on an offline tool for identifying duplicate and cold files, forecasting storage growth and recommending cleanup or archiving based on filesystem metadata. **Stack:** Python, FastAPI, scikit-learn, Ollama, SQLite. |
-
-## Other projects
-
-- **[Local AI Document Q&A](https://github.com/AayushJB03/Local-AI-Doc-RAG)** — Fully local PDF question answering with source-chunk references using Qwen3, Ollama, ChromaDB, FastAPI and Angular.
-- **[Blog Writing Crew](https://github.com/AayushJB03/blog_writing_crew)** — A CrewAI and Gemini learning project in which researcher, writer and editor agents collaborate on a Markdown blog post.
-- **[Vertex Learning Platform](https://github.com/AayushJB03/learning-platform)** — A Next.js learning platform exploring natural-language search to find relevant moments in lesson videos.
+| [Local AI Document Q&A](https://github.com/AayushJB03/Local-AI-Doc-RAG) | Fully local PDF question answering with source-chunk references using Qwen3, Ollama, ChromaDB, FastAPI and Angular. |
+| [Blog Writing Crew](https://github.com/AayushJB03/blog_writing_crew) | CrewAI and Gemini learning project with researcher, writer and editor agents collaborating on a Markdown blog post. |
+| [Vertex Learning Platform](https://github.com/AayushJB03/learning-platform) | Next.js learning platform exploring natural-language search to find relevant moments in lesson videos. |
 
 ## Research & publications
 
@@ -38,11 +67,13 @@ I build evidence-grounded AI applications, retrieval systems, multi-agent workfl
 
 ## Education & certifications
 
-**Vishwakarma Institute of Technology, Pune** — B.Tech IT (2023–2027 expected)
+**Vishwakarma Institute of Technology, Pune** — B.Tech in Information Technology, 2023–2027 (expected) · CGPA: 8.80/10 (provisional).
 
 Coursework: Machine Learning, Deep Learning, NLP, Responsible AI, Data Structures & Algorithms, Cloud Computing.
 
 - [Deep Learning Specialization — DeepLearning.AI / Coursera](https://www.coursera.org/account/accomplishments/specialization/MM0ATDHZL9D9)
 - [Building Generative AI Skills for Developers — LinkedIn Learning](https://www.linkedin.com/learning/certificates/3c3d9d17f86e41649a53687bebd70d51025be35049256eef19d7891c31033db1)
 
-I'm open to internship and early-career opportunities in applied AI, backend and software engineering.
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/aayush-bhadbhade/) · [Portfolio](https://aayush-portfolio-one-delta.vercel.app/)
